@@ -677,7 +677,7 @@ function [takeoff_distance, landing_distance, aircraft] = BlownWingAnalysis(airc
     h_end = aircraft.h_ups + (x_end - aircraft.x_ups)*tand(aircraft.u_upsweep);
     th_ts = min(atand(aircraft.h_ups/(aircraft.x_ups - x_mlg)), atand(h_end/(x_end - x_mlg)));   % deg
     theta_max = th_ts - 2;                                                 % 2 deg clearance
-    th_5ft = 14;  gam_max = 22;  qmax = 8;  n_max = 1.3;                   % deg, deg, deg/s, -: pitch below 5 ft, path angle, pitch rate, load factor
+    th_5ft = 14;  gam_max = 21;  qmax = 8;  n_max = 1.4;                   % deg, deg, deg/s, -: pitch below 5 ft, path angle, pitch rate, load factor
     aircraft.th_tailstrike = th_ts;
     aircraft.tipback = atand((x_mlg - aircraft.x_cg)/aircraft.z_cg);       % deg, must exceed the tail-strike angle (Raymer ch. 11)
     disp(['Tail-strike attitude: ' num2str(th_ts) ' deg, pitch limit ' num2str(theta_max) ' deg, tip-back ' num2str(aircraft.tipback) ' deg'])   
