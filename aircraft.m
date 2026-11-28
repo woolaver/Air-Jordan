@@ -108,7 +108,7 @@ aircraft.Pcr_P0 = .8; %estimate from preliminary sizing
 
 
 %Blown wing analysis properties
-aircraft.prop_diameter = 5.4; % ft, 12 props + 5 % gaps fill 86.4 % of a 75 ft span (C17); sets the smallest wing, 625 ft^2
+aircraft.prop_diameter = 5.3; % ft, 12 props + 5 % gaps fill 86.4 % of a 75 ft span (C17); sets the smallest wing, 625 ft^2
 aircraft.fB = 0.8;   % start value; recomputed from the prop layout in BlownWingAnalysis
 aircraft.max_power = 550*2896; %slug*ft^2/s^3, from P-S plot 1765 hp
 aircraft.approach_power_frac = 0.18; %max power approach
