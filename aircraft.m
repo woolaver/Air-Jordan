@@ -86,9 +86,9 @@ aircraft.eb_star = b.e_cell_Whkg * 3600 * 0.82;
 aircraft.R_em = 25;       % nmi, alternate airport after the 200 nmi mission (TG out)
 aircraft.h_em = 5000;     % ft, missed approach, climb to 5,000 ft, divert, landing
 aircraft.t_app = 3/60;    % h, approach + landing at approach power (C17)
-aircraft.k_E = 0.935;     % battery calibration: 200 nmi electric, TG fails at 5,000 ft in the descent, alternate at 10 % SOC
-aircraft.k_F_trip = 1.11; % fuel calibration to the same simulation: trip fuel of the 400 nmi mission (C17 overall: 0.887)
-aircraft.k_F_res  = 1.22; % reserve fuel: go-around, 45 min hold at 5,000 ft, 30 nmi divert at low altitude
+aircraft.k_E = 0.957;     % battery calibration: 200 nmi electric, TG fails at 5,000 ft in the descent, alternate at 10 % SOC
+aircraft.k_F_trip = 1.125; % fuel calibration to the same simulation: trip fuel of the 400 nmi mission (C17 overall: 0.887)
+aircraft.k_F_res  = 1.26; % reserve fuel: go-around, 45 min hold at 5,000 ft, 30 nmi divert at low altitude
 aircraft.battery_degredation = b.fade; %assuing battery replacement at 90% of battery max charge
 aircraft.DoD = b.soc_max - b.soc_min;
 
@@ -220,7 +220,7 @@ aircraft.IR_a        = 0.02;     % [1/yr]   hull insurance rate
 aircraft.f_financing = 0.07;     % [-]      financing as a fraction of DOC
 
 %% 16 deg upsweep set (overrides the values above)
-aircraft.u_upsweep = 16;
+aircraft.u_upsweep = 12.5;
 aircraft.L_tc0     = 9.7;                                                        % ft, 19.9 deg tail cone (check in CAD)
 aircraft.dL_tc     = aircraft.L_tc0*(tand(19.9)/tand(aircraft.u_upsweep) - 1);   % +2.55 ft, same tail height
 aircraft.fuselage_length = 34.5625 + aircraft.dL_tc;
